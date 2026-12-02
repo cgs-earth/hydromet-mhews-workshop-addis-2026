@@ -66,3 +66,15 @@ Here’s the agenda for this office hour:
 
 This will be a living repository as we continue with the office hours. Stay tuned!
 
+
+## Third Office Hours: December 3, 2026
+
+Here’s the agenda for this office hour:
+
+- **Country updates** — Share progress from country teams and discuss where support is needed.
+- **HydroServer v2.0** — Briefly cover what’s changing, the planned Playground upgrade, and how to migrate existing deployments to v2.
+- **Country roadmaps and requirements** — Review country priorities for HydroServer and wis2box and discuss next steps for developers and IT teams.
+
+We’ll follow this [presentation during the session](https://canva.link/1wz34s9qufqzf96).
+
+
