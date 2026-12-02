@@ -75,6 +75,6 @@ Here’s the agenda for this office hour:
 - **HydroServer v2.0** — Briefly cover what’s changing, the planned Playground upgrade, and how to migrate existing deployments to v2.
 - **Country roadmaps and requirements** — Review country priorities for HydroServer and wis2box and discuss next steps for developers and IT teams.
 
-We’ll follow this [presentation during the session](https://canva.link/1wz34s9qufqzf96).
+We’ll follow this [presentation](https://canva.link/1wz34s9qufqzf96) during the session.
 
 
