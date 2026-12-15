@@ -77,10 +77,11 @@ We hold office hours every two weeks after the workshop. Visit the [office hours
 
 - [wis2box documentation — Version 1.3.0](https://docs.wis2box.wis.wmo.int/en/1.3.0/)
 - [wis2box training](https://training.wis2box.wis.wmo.int/)
-- [WMO Free and Open Source Software Guide — Draft](https://wmo-im.github.io/wmo-foss-guide/guide/wmo-foss-guide-DRAFT.html#_wmo_members)
 - [wis2box training materials — Addis Ababa Workshop 2026](https://github.com/cgs-earth/hydromet-mhews-workshop-addis-2026/tree/main/wis2box_training)
+- [WMO Free and Open Source Software Guide — Draft](https://wmo-im.github.io/wmo-foss-guide/guide/wmo-foss-guide-DRAFT.html#_wmo_members)
 - [WIS2.0 moodle](https://etrp.wmo.int/course/index.php?categoryid=88)
 - [WIS2.0 Overview](https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/wmo-information-system-wis/wis2-overview)
+- [WIS2.0 Cookbook](https://wmo-im.github.io/wis2-cookbook/cookbook/latest/wis2-cookbook-STABLE.html)
 
 ## After Action Report
 The action report post-workshop can be found [here](https://github.com/cgs-earth/hydromet-mhews-workshop-addis-2026/blob/main/materials/After%20Action%20Report_Peer-to-Peer%20Technical%20Workshop_Addis%20Ababa_September%202026.pdf)
